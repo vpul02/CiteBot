@@ -1,0 +1,4 @@
+venv
+uploaded_docs
+stored_embeddings
+.env
